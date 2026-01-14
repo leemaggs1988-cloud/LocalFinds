@@ -1,0 +1,2 @@
+# LocalFinds
+Replit Blank Template
